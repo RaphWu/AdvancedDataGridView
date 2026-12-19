@@ -29,3 +29,37 @@ A "contributor" is any person that distributes its contribution under this licen
 (D) If you distribute any portion of the software in source code form, you may do so only under this license by including a complete copy of this license with your distribution. If you distribute any portion of the software in compiled or object code form, you may only do so under a license that complies with this license.
 
 (E) The software is licensed "as-is." You bear the risk of using it. The contributors give no express warranties, guarantees or conditions. You may have additional consumer rights under your local laws which this license cannot change. To the extent permitted under your local laws, the contributors exclude the implied warranties of merchantability, fitness for a particular purpose and non-infringement.
+
+---
+
+微軟公用授權條款 (Microsoft Public License, Ms-PL)
+
+本授權條款規範隨附軟體的使用。若您使用該軟體，即表示您接受本授權條款。若您不接受本授權條款，請勿使用該軟體。
+
+1. 定義
+
+「重製」(reproduce)、「重製物」(reproduction)、「衍生著作」(derivative works) 及「散佈」(distribution) 等詞彙，在此處的定義與美國著作權法中的定義相同。
+
+「貢獻」(contribution) 指原始軟體，或對該軟體所做的任何增補或變更。
+
+「貢獻者」(contributor) 指依據本授權條款散佈其貢獻的任何個人或實體。
+
+「授權專利」(licensed patents) 指貢獻者所擁有的專利請求項 (patent claims)，且該等請求項直接涵蓋其所做的貢獻。
+
+2. 權利授與
+
+(A) 著作權授與——在遵守本授權條款（包括第 3 節中的授權條件與限制）之前提下，每位貢獻者授予您一項非專屬、全球性、免權利金的著作權授權，允許您重製其貢獻、製作其貢獻的衍生著作，並散佈其貢獻或由您所製作的任何衍生著作。
+
+(B) 專利授與——在遵守本授權條款（包括第 3 節中的授權條件與限制）之前提下，每位貢獻者就其「授權專利」授予您一項非專屬、全球性、免權利金的授權，允許您針對軟體中包含的貢獻（或該貢獻的衍生著作），進行製造、委託製造、使用、銷售、要約銷售、進口及/或以其他方式處分。
+
+3. 條件與限制
+
+(A) 不含商標授權——本授權條款並未授予您使用任何貢獻者之名稱、標誌或商標的權利。
+
+(B) 若您針對軟體所涉及的專利，對任何貢獻者提出專利侵權主張，則該貢獻者授予您的軟體專利授權將自動終止。
+
+(C) 若您散佈軟體的任何部分，必須保留軟體中原有的所有著作權、專利、商標及歸屬聲明 (attribution notices)。
+
+(D) 若您以原始碼 (source code) 形式散佈軟體的任何部分，則必須依據本授權條款進行，並在散佈時附上本授權條款的完整副本。若您散佈本軟體的任何部分（以編譯碼或目的碼形式），則必須依據符合本授權條款的授權條款為之。
+
+(E) 本軟體係依「現狀」授權。使用本軟體之風險由您自行承擔。貢獻者不提供任何明示的保證、擔保或條件。根據當地法律，您可能享有額外的消費者權利，而本授權條款無法變更這些權利。在當地法律允許的範圍內，貢獻者排除一切默示保證，包括適銷性、特定用途之適用性及不侵權之保證。
